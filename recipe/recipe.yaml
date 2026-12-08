@@ -15,7 +15,7 @@ source:
 
 build:
   # osx build disabled due to issue GH18
-  number: 0
+  number: 1
   skip: win or osx
   script:
     - mkdir build
@@ -34,7 +34,7 @@ requirements:
     - ninja
     - perl
     - pkgconf
-    - postgresql
+    - postgresql-devel
     - postgis
   run:
     - ${{ pin_compatible('cgal', exact=True) }}
