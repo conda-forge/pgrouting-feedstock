@@ -34,7 +34,7 @@ requirements:
     - ninja
     - perl
     - pkgconf
-    - postgresql
+    - postgresql-devel
     - postgis
   run:
     - ${{ pin_compatible('cgal', exact=True) }}
