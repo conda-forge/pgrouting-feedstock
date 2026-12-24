@@ -44,7 +44,7 @@ requirements:
 tests:
   - package_contents:
       lib:
-        - pgrouting-4.0
+        - pgrouting-4.1
 
 about:
   license: GPL-2.0-only
