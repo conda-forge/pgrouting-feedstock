@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: pgrouting
-  version: "4.0.3"
+  version: "4.1.0"
   sha256: fb0d9ef3247a95166e172412734fda9746233912601a4891cbcf02fe87764140
 
 package:
@@ -11,11 +11,11 @@ package:
 
 source:
   url: https://github.com/pgrouting/${{ name }}/archive/v${{ version }}.tar.gz
-  sha256: 1cbf127cc3d73a7244ccc6ce1c47afb464e14628495ae3da1f9326f957351317
+  sha256: 76b9afc0c0536192d6f2a7e2944c16a68686e9c4522fbe65fcb06ed1b7e487c1
 
 build:
   # osx build disabled due to issue GH18
-  number: 1
+  number: 0
   skip: win or osx
   script:
     - mkdir build
